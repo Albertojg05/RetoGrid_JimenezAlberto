@@ -1,0 +1,92 @@
+:root {
+    --color-header: #50e0d2;
+    --color-navigation: #3fc83c;
+    --color-aside: #6ce44f;
+    --color-content: #2ac5e1;
+    --color-section: #2154a6;
+    --color-footer: #5bf7e8;
+    --color-texto: #FFFFFF;
+}
+
+.grid {
+    display: grid;
+    height: 30%;
+    margin: auto;
+    grid-template-columns: 12% 15% 15%;
+    grid-template-rows: 5vh 5vh 15vh 15vh 5vh;
+    column-gap: 0.5em;
+    row-gap: 0.5em;
+    justify-content: center;
+}
+
+.header {
+    grid-column: 1/4;
+    grid-row: 1/2;
+}
+
+.navigation {
+    grid-column: 1/4;
+    grid-row: 2/3;
+}
+
+.aside {
+    grid-column: 1/2;
+    grid-row: 3/5;
+}
+
+.content {
+    grid-column: 2/4;
+    grid-row: 3/4;
+}
+
+.section {
+    grid-column: 2/4;
+    grid-row: 4/5;
+}
+
+.footer {
+    grid-column: 1/4;
+    grid-row: 5/6;
+}
+
+.primero {
+    background-color: var(--color-header);
+    color: var(--color-texto);
+    align-content: center;
+    text-align: center;
+}
+
+.segundo {
+    background-color: var(--color-navigation);
+    color: var(--color-texto);
+    align-content: center;
+    text-align: center;
+}
+
+.tercero {
+    background-color: var(--color-aside);
+    color: var(--color-texto);
+    align-content: center;
+    text-align: center;
+}
+
+.cuarto {
+    background-color: var(--color-content);
+    color: var(--color-texto);
+    align-content: center;
+    text-align: center;
+}
+
+.quinto {
+    background-color: var(--color-section);
+    color: var(--color-texto);
+    align-content: center;
+    text-align: center;
+}
+
+.sexto {
+    background-color: var(--color-footer);
+    color: var(--color-texto);
+    align-content: center;
+    text-align: center;
+}
